@@ -62,12 +62,12 @@ public final class Shubham implements JavaDeveloper, AnimeEnjoyer, NightCoder {
 ## VibingTo
 
 <p align="center">
-  <a href="https://www.last.fm/user/Shubham_jha"><img alt="Last.fm" height="28" src="https://cdn.simpleicons.org/lastdotfm/red" /></a>&emsp;<img src="assets/chainsaw-man-sozai.gif" alt="chainsaw-man" width="28" style="border-radius: 4px;">&emsp;<a href="https://anilist.co/user/ShubhamJha/"><img alt="AniList" height="28" src="https://cdn.simpleicons.org/anilist/02A9FF" /></a>&emsp;  <a href="https://myanimelist.net/profile/SHUBHAM_jha"><img alt="MyAnimeList" height="28" src="https://cdn.myanimelist.net/images/favicon.ico" /></a>&emsp;<a href="https://simkl.com/2218813/stats/"><img alt="Simkl" height="28" src="assets/simkl.svg" /></a>
+  <a href="https://listenbrainz.org/user/Shubham_jha/"><img alt="ListenBrainz" height="28" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/listenbrainz.svg" /></a>&emsp;<img src="assets/chainsaw-man-sozai.gif" alt="chainsaw-man" width="28" style="border-radius: 4px;">&emsp;<a href="https://anilist.co/user/ShubhamJha/"><img alt="AniList" height="28" src="https://cdn.simpleicons.org/anilist/02A9FF" /></a>&emsp;  <a href="https://myanimelist.net/profile/SHUBHAM_jha"><img alt="MyAnimeList" height="28" src="https://cdn.myanimelist.net/images/favicon.ico" /></a>&emsp;<a href="https://simkl.com/2218813/stats/"><img alt="Simkl" height="28" src="assets/simkl.svg" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.last.fm/user/Shubham_jha">
-    <img src="https://lastfm-recently-played.vercel.app/api?user=Shubham_jha&count=1&width=400" alt="Last.fm" />
+  <a href="https://listenbrainz.org/user/Shubham_jha/">
+    <img src="https://lastfm-github-profile.vercel.app/api?user=Shubham_jha&source=listenbrainz&mode=recent&width=400" alt="ListenBrainz" />
   </a>
 </p>
 
