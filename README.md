@@ -55,6 +55,9 @@ public final class Shubham implements JavaDeveloper, AnimeEnjoyer, NightCoder {
   <img alt="Linux" height="36" src="https://www.svgrepo.com/show/448236/linux.svg" />
   <img alt="Apple" height="36" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/apple-light.png" />
   <img alt="OpenCode" height="36" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/opencode-dark.svg" />
+  <img alt="T3 Code" height="36" src="https://cdn.jsdelivr.net/gh/pingdotgg/t3code@main/apps/docs/public/logo.svg" />
+  <img alt="Antigravity" height="36" src="https://cdn.jsdelivr.net/gh/pingdotgg/t3code@main/apps/marketing/public/harnesses/antigravity.svg" />
+  <img alt="Devin" height="36" src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/devin-color.svg" />
 </p>
 
 <p align="right"><img src="assets/mythikore-anime-girl.gif" alt="anime-girl" height="50" style="border-radius: 4px;"></p>
